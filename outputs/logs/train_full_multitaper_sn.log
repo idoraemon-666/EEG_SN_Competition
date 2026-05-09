@@ -1,0 +1,54 @@
+nohup: ignoring input
+[INFO] root        : /home/uu202313427/EEG_SN_Competition
+[INFO] feature file: /home/uu202313427/EEG_SN_Competition/data/features/train_multitaper_10s.npz
+[INFO] X           : (2400, 120)
+[INFO] subjects    : 60
+[INFO] device      : cuda
+[INFO] norm        : stratified
+[INFO] pre_norm    : subject_minmax
+[full] epoch 001/120 loss=0.7988 train_window_acc=0.4704
+[full] epoch 010/120 loss=0.5793 train_window_acc=0.6996
+[full] epoch 020/120 loss=0.5231 train_window_acc=0.7538
+[full] epoch 030/120 loss=0.4963 train_window_acc=0.7558
+[full] epoch 040/120 loss=0.4803 train_window_acc=0.7758
+[full] epoch 050/120 loss=0.4564 train_window_acc=0.7871
+[full] epoch 060/120 loss=0.4531 train_window_acc=0.7892
+[full] epoch 070/120 loss=0.4355 train_window_acc=0.8029
+[full] epoch 080/120 loss=0.4321 train_window_acc=0.8046
+[full] epoch 090/120 loss=0.4196 train_window_acc=0.8113
+[full] epoch 100/120 loss=0.4032 train_window_acc=0.8237
+[full] epoch 110/120 loss=0.4149 train_window_acc=0.8154
+[full] epoch 120/120 loss=0.3786 train_window_acc=0.8342
+================================================================================
+[OK] saved final checkpoint: /home/uu202313427/EEG_SN_Competition/outputs/checkpoints/final_multitaper_10s_stratified_subject_minmax.pt
+[OK] saved train summary    : /home/uu202313427/EEG_SN_Competition/outputs/cv_results/final_train_multitaper_10s_stratified_subject_minmax.json
+{
+  "window_acc": 0.87125,
+  "confusion_matrix": [
+    [
+      1048,
+      152
+    ],
+    [
+      157,
+      1043
+    ]
+  ],
+  "auc": 0.9410472222222223,
+  "trial_acc": 0.9604166666666667,
+  "n_trials": 480,
+  "trial_confusion_matrix": [
+    [
+      231,
+      9
+    ],
+    [
+      10,
+      230
+    ]
+  ],
+  "neu_acc": 0.9625,
+  "pos_acc": 0.9583333333333334,
+  "DEP_trial_acc": 0.9375,
+  "HC_trial_acc": 0.971875
+}

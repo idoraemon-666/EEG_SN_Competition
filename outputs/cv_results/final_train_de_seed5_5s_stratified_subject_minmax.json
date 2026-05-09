@@ -1,0 +1,37 @@
+{
+  "checkpoint": "/home/uu202313427/EEG_SN_Competition/outputs/checkpoints/final_de_seed5_5s_stratified_subject_minmax.pt",
+  "feature_path": "/home/uu202313427/EEG_SN_Competition/data/features/train_de_5s.npz",
+  "n_samples": 4800,
+  "input_dim": 120,
+  "n_subjects": 60,
+  "final_train_metrics": {
+    "window_acc": 0.806875,
+    "confusion_matrix": [
+      [
+        1968,
+        432
+      ],
+      [
+        495,
+        1905
+      ]
+    ],
+    "auc": 0.8872005208333333,
+    "trial_acc": 0.9270833333333334,
+    "n_trials": 480,
+    "trial_confusion_matrix": [
+      [
+        224,
+        16
+      ],
+      [
+        19,
+        221
+      ]
+    ],
+    "neu_acc": 0.9333333333333333,
+    "pos_acc": 0.9208333333333333,
+    "DEP_trial_acc": 0.9,
+    "HC_trial_acc": 0.940625
+  }
+}

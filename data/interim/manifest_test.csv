@@ -1,0 +1,11 @@
+﻿split,subject_id,user_id,group,filename,file_path,abs_path,rel_path
+test,P_test1,P_test1,TEST,P_test1.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test1.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test1.mat,data\raw\test\P_test1.mat
+test,P_test10,P_test10,TEST,P_test10.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test10.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test10.mat,data\raw\test\P_test10.mat
+test,P_test2,P_test2,TEST,P_test2.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test2.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test2.mat,data\raw\test\P_test2.mat
+test,P_test3,P_test3,TEST,P_test3.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test3.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test3.mat,data\raw\test\P_test3.mat
+test,P_test4,P_test4,TEST,P_test4.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test4.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test4.mat,data\raw\test\P_test4.mat
+test,P_test5,P_test5,TEST,P_test5.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test5.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test5.mat,data\raw\test\P_test5.mat
+test,P_test6,P_test6,TEST,P_test6.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test6.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test6.mat,data\raw\test\P_test6.mat
+test,P_test7,P_test7,TEST,P_test7.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test7.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test7.mat,data\raw\test\P_test7.mat
+test,P_test8,P_test8,TEST,P_test8.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test8.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test8.mat,data\raw\test\P_test8.mat
+test,P_test9,P_test9,TEST,P_test9.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test9.mat,D:\projects\EEG_SN_Competition\data\raw\test\P_test9.mat,data\raw\test\P_test9.mat

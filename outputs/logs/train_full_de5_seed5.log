@@ -1,0 +1,54 @@
+nohup: ignoring input
+[INFO] root        : /home/uu202313427/EEG_SN_Competition
+[INFO] feature file: /home/uu202313427/EEG_SN_Competition/data/features/train_de_5s.npz
+[INFO] X           : (4800, 120)
+[INFO] subjects    : 60
+[INFO] device      : cuda
+[INFO] norm        : stratified
+[INFO] pre_norm    : subject_minmax
+[full] epoch 001/120 loss=0.7786 train_window_acc=0.5004
+[full] epoch 010/120 loss=0.5931 train_window_acc=0.6873
+[full] epoch 020/120 loss=0.5500 train_window_acc=0.7238
+[full] epoch 030/120 loss=0.5305 train_window_acc=0.7369
+[full] epoch 040/120 loss=0.5064 train_window_acc=0.7585
+[full] epoch 050/120 loss=0.5066 train_window_acc=0.7552
+[full] epoch 060/120 loss=0.4994 train_window_acc=0.7571
+[full] epoch 070/120 loss=0.4917 train_window_acc=0.7612
+[full] epoch 080/120 loss=0.4851 train_window_acc=0.7723
+[full] epoch 090/120 loss=0.4831 train_window_acc=0.7702
+[full] epoch 100/120 loss=0.4782 train_window_acc=0.7692
+[full] epoch 110/120 loss=0.4657 train_window_acc=0.7831
+[full] epoch 120/120 loss=0.4620 train_window_acc=0.7821
+================================================================================
+[OK] saved final checkpoint: /home/uu202313427/EEG_SN_Competition/outputs/checkpoints/final_de_seed5_5s_stratified_subject_minmax.pt
+[OK] saved train summary    : /home/uu202313427/EEG_SN_Competition/outputs/cv_results/final_train_de_seed5_5s_stratified_subject_minmax.json
+{
+  "window_acc": 0.806875,
+  "confusion_matrix": [
+    [
+      1968,
+      432
+    ],
+    [
+      495,
+      1905
+    ]
+  ],
+  "auc": 0.8872005208333333,
+  "trial_acc": 0.9270833333333334,
+  "n_trials": 480,
+  "trial_confusion_matrix": [
+    [
+      224,
+      16
+    ],
+    [
+      19,
+      221
+    ]
+  ],
+  "neu_acc": 0.9333333333333333,
+  "pos_acc": 0.9208333333333333,
+  "DEP_trial_acc": 0.9,
+  "HC_trial_acc": 0.940625
+}

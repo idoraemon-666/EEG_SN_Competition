@@ -1,0 +1,31 @@
+nohup: ignoring input
+[INFO] root       : /home/uu202313427/EEG_SN_Competition
+[INFO] method     : de
+[INFO] bands      : ['theta', 'alpha', 'beta', 'gamma']
+[INFO] train files: 60
+[INFO] test files : 10
+[TRAIN]   5/60 subjects | samples=400 | elapsed=70.4s
+[TRAIN]  10/60 subjects | samples=800 | elapsed=135.7s
+[TRAIN]  15/60 subjects | samples=1200 | elapsed=201.0s
+[TRAIN]  20/60 subjects | samples=1600 | elapsed=266.3s
+[TRAIN]  25/60 subjects | samples=2000 | elapsed=331.6s
+[TRAIN]  30/60 subjects | samples=2400 | elapsed=396.8s
+[TRAIN]  35/60 subjects | samples=2800 | elapsed=462.0s
+[TRAIN]  40/60 subjects | samples=3200 | elapsed=527.3s
+[TRAIN]  45/60 subjects | samples=3600 | elapsed=592.5s
+[TRAIN]  50/60 subjects | samples=4000 | elapsed=657.7s
+[TRAIN]  55/60 subjects | samples=4400 | elapsed=722.8s
+[TRAIN]  60/60 subjects | samples=4800 | elapsed=787.9s
+[TEST ]   1/10 users | samples=8 | elapsed=1.4s
+[TEST ]   2/10 users | samples=16 | elapsed=2.8s
+[TEST ]   3/10 users | samples=24 | elapsed=4.1s
+[TEST ]   4/10 users | samples=32 | elapsed=5.5s
+[TEST ]   5/10 users | samples=40 | elapsed=6.8s
+[TEST ]   6/10 users | samples=48 | elapsed=8.2s
+[TEST ]   7/10 users | samples=56 | elapsed=9.6s
+[TEST ]   8/10 users | samples=64 | elapsed=10.9s
+[TEST ]   9/10 users | samples=72 | elapsed=12.3s
+[TEST ]  10/10 users | samples=80 | elapsed=13.6s
+[OK] train features: /home/uu202313427/EEG_SN_Competition/data/features/train_de_5s.npz | X=(4800, 120) y=(4800,)
+[OK] test features : /home/uu202313427/EEG_SN_Competition/data/features/test_de_5s.npz | X=(80, 120)
+[OK] summary       : /home/uu202313427/EEG_SN_Competition/data/features/summary_de_5s.json

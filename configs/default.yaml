@@ -1,0 +1,58 @@
+# Default config for EEG_SN_Competition
+project:
+  seed: 2024
+
+paths:
+  raw_root: raw
+  train_root: raw/train
+  test_root: raw/test
+  interim_dir: data/interim
+  feature_dir: data/features
+  split_dir: data/processed/splits
+  output_dir: outputs
+
+raw_data:
+  train_dep_dirname: 抑郁症患者
+  train_hc_dirname: 正常人
+  test_dirname: test
+  train_neutral_key: EEG_data_neu
+  train_positive_key: EEG_data_pos
+  test_key_candidates: [test_eeg_c, EEG_data, data]
+
+signal:
+  sampling_rate: 250
+  n_channels: 30
+  train_trial_seconds: 50
+  test_trial_seconds: 10
+  train_trials_per_class: 4
+  test_trials_per_subject: 8
+
+features:
+  method: multitaper
+  bands:
+    theta: [4, 7]
+    alpha: [8, 13]
+    beta: [14, 30]
+    gamma: [31, 50]
+  window_seconds: 10
+  step_seconds: 10
+  log_power: true
+
+model:
+  name: mlp_stratified_norm
+  hidden_dim: 64
+  dropout: 0.25
+  num_classes: 2
+
+train:
+  cv_folds: 5
+  epochs: 100
+  batch_size: 256
+  lr_first: 0.005
+  lr_after: 0.001
+  lr_switch_epoch: 40
+  weight_decay: 0.0
+  device: auto
+
+submission:
+  filename: submission.xlsx

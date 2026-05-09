@@ -1,0 +1,45 @@
+{
+  "method": "multitaper",
+  "fs": 250,
+  "n_channels": 30,
+  "bands": [
+    [
+      "theta",
+      4.0,
+      7.0
+    ],
+    [
+      "alpha",
+      8.0,
+      13.0
+    ],
+    [
+      "beta",
+      14.0,
+      30.0
+    ],
+    [
+      "gamma",
+      31.0,
+      50.0
+    ]
+  ],
+  "window_sec": 10,
+  "stride_sec": 10,
+  "train_video_sec": 50,
+  "train_subject_files": 60,
+  "test_subject_files": 10,
+  "train_X_shape": [
+    2400,
+    120
+  ],
+  "test_X_shape": [
+    80,
+    120
+  ],
+  "train_label_count": {
+    "neu_0": 1200,
+    "pos_1": 1200
+  },
+  "feature_order": "ch1_theta,ch1_alpha,ch1_beta,ch1_gamma,ch2_theta,...,ch30_gamma"
+}

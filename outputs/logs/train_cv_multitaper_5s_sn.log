@@ -1,0 +1,106 @@
+nohup: ignoring input
+[INFO] root        : /home/uu202313427/EEG_SN_Competition
+[INFO] feature file: /home/uu202313427/EEG_SN_Competition/data/features/train_multitaper_5s.npz
+[INFO] X           : (4800, 120)
+[INFO] subjects    : 60
+[INFO] device      : cuda
+[INFO] norm        : stratified
+[INFO] pre_norm    : subject_minmax
+================================================================================
+[fold 1] train_samples=3840 val_samples=960
+[fold 1] train_subjects=48 val_subjects=12
+[fold 1] epoch 001/120 loss=0.8199 train_acc=0.4482 val_window_acc=0.6271 val_trial_acc=0.6979
+[fold 1] epoch 010/120 loss=0.5778 train_acc=0.7042 val_window_acc=0.6667 val_trial_acc=0.7604
+[fold 1] epoch 020/120 loss=0.5529 train_acc=0.7198 val_window_acc=0.6937 val_trial_acc=0.7917
+[fold 1] epoch 030/120 loss=0.5177 train_acc=0.7453 val_window_acc=0.7188 val_trial_acc=0.8021
+[fold 1] epoch 040/120 loss=0.5054 train_acc=0.7622 val_window_acc=0.7208 val_trial_acc=0.8021
+[fold 1] epoch 050/120 loss=0.4917 train_acc=0.7659 val_window_acc=0.7146 val_trial_acc=0.7917
+[fold 1] epoch 060/120 loss=0.4844 train_acc=0.7820 val_window_acc=0.7083 val_trial_acc=0.8021
+[fold 1] epoch 070/120 loss=0.4847 train_acc=0.7729 val_window_acc=0.7010 val_trial_acc=0.7917
+[fold 1] epoch 080/120 loss=0.4655 train_acc=0.7815 val_window_acc=0.6969 val_trial_acc=0.7917
+[fold 1] epoch 090/120 loss=0.4670 train_acc=0.7844 val_window_acc=0.6937 val_trial_acc=0.7917
+[fold 1] epoch 100/120 loss=0.4554 train_acc=0.7904 val_window_acc=0.6948 val_trial_acc=0.7917
+[fold 1] epoch 110/120 loss=0.4449 train_acc=0.7995 val_window_acc=0.6937 val_trial_acc=0.7812
+[fold 1] epoch 120/120 loss=0.4356 train_acc=0.7966 val_window_acc=0.6927 val_trial_acc=0.7917
+================================================================================
+[fold 2] train_samples=3840 val_samples=960
+[fold 2] train_subjects=48 val_subjects=12
+[fold 2] epoch 001/120 loss=0.7916 train_acc=0.4727 val_window_acc=0.6427 val_trial_acc=0.7188
+[fold 2] epoch 010/120 loss=0.5827 train_acc=0.6964 val_window_acc=0.6844 val_trial_acc=0.7604
+[fold 2] epoch 020/120 loss=0.5476 train_acc=0.7214 val_window_acc=0.6979 val_trial_acc=0.7604
+[fold 2] epoch 030/120 loss=0.5019 train_acc=0.7521 val_window_acc=0.6927 val_trial_acc=0.7708
+[fold 2] epoch 040/120 loss=0.4994 train_acc=0.7578 val_window_acc=0.6896 val_trial_acc=0.7708
+[fold 2] epoch 050/120 loss=0.4762 train_acc=0.7802 val_window_acc=0.6917 val_trial_acc=0.7708
+[fold 2] epoch 060/120 loss=0.4700 train_acc=0.7794 val_window_acc=0.6969 val_trial_acc=0.7708
+[fold 2] epoch 070/120 loss=0.4641 train_acc=0.7849 val_window_acc=0.6927 val_trial_acc=0.7812
+[fold 2] epoch 080/120 loss=0.4529 train_acc=0.7914 val_window_acc=0.6906 val_trial_acc=0.7917
+[fold 2] epoch 090/120 loss=0.4453 train_acc=0.7917 val_window_acc=0.6823 val_trial_acc=0.7708
+[fold 2] epoch 100/120 loss=0.4342 train_acc=0.7997 val_window_acc=0.6875 val_trial_acc=0.7708
+[fold 2] epoch 110/120 loss=0.4247 train_acc=0.8049 val_window_acc=0.6854 val_trial_acc=0.7812
+[fold 2] epoch 120/120 loss=0.4178 train_acc=0.8104 val_window_acc=0.6823 val_trial_acc=0.7812
+================================================================================
+[fold 3] train_samples=3840 val_samples=960
+[fold 3] train_subjects=48 val_subjects=12
+[fold 3] epoch 001/120 loss=0.8054 train_acc=0.4685 val_window_acc=0.6469 val_trial_acc=0.7500
+[fold 3] epoch 010/120 loss=0.5811 train_acc=0.7044 val_window_acc=0.6844 val_trial_acc=0.8021
+[fold 3] epoch 020/120 loss=0.5450 train_acc=0.7312 val_window_acc=0.7073 val_trial_acc=0.7812
+[fold 3] epoch 030/120 loss=0.5172 train_acc=0.7508 val_window_acc=0.6969 val_trial_acc=0.8021
+[fold 3] epoch 040/120 loss=0.5009 train_acc=0.7674 val_window_acc=0.7104 val_trial_acc=0.8229
+[fold 3] epoch 050/120 loss=0.4880 train_acc=0.7643 val_window_acc=0.6906 val_trial_acc=0.7917
+[fold 3] epoch 060/120 loss=0.4874 train_acc=0.7711 val_window_acc=0.6948 val_trial_acc=0.8125
+[fold 3] epoch 070/120 loss=0.4739 train_acc=0.7779 val_window_acc=0.6948 val_trial_acc=0.7917
+[fold 3] epoch 080/120 loss=0.4754 train_acc=0.7747 val_window_acc=0.6958 val_trial_acc=0.7708
+[fold 3] epoch 090/120 loss=0.4563 train_acc=0.7846 val_window_acc=0.6948 val_trial_acc=0.7708
+[fold 3] epoch 100/120 loss=0.4501 train_acc=0.7901 val_window_acc=0.6937 val_trial_acc=0.7500
+[fold 3] epoch 110/120 loss=0.4491 train_acc=0.7945 val_window_acc=0.6896 val_trial_acc=0.7292
+[fold 3] epoch 120/120 loss=0.4409 train_acc=0.7961 val_window_acc=0.6792 val_trial_acc=0.7500
+================================================================================
+[fold 4] train_samples=3840 val_samples=960
+[fold 4] train_subjects=48 val_subjects=12
+[fold 4] epoch 001/120 loss=0.7584 train_acc=0.4922 val_window_acc=0.6865 val_trial_acc=0.7604
+[fold 4] epoch 010/120 loss=0.5876 train_acc=0.7031 val_window_acc=0.7219 val_trial_acc=0.7812
+[fold 4] epoch 020/120 loss=0.5533 train_acc=0.7227 val_window_acc=0.7427 val_trial_acc=0.8542
+[fold 4] epoch 030/120 loss=0.5291 train_acc=0.7391 val_window_acc=0.7396 val_trial_acc=0.8542
+[fold 4] epoch 040/120 loss=0.5120 train_acc=0.7523 val_window_acc=0.7417 val_trial_acc=0.8646
+[fold 4] epoch 050/120 loss=0.5015 train_acc=0.7622 val_window_acc=0.7229 val_trial_acc=0.8438
+[fold 4] epoch 060/120 loss=0.4897 train_acc=0.7703 val_window_acc=0.7333 val_trial_acc=0.8542
+[fold 4] epoch 070/120 loss=0.4872 train_acc=0.7721 val_window_acc=0.7292 val_trial_acc=0.8333
+[fold 4] epoch 080/120 loss=0.4729 train_acc=0.7810 val_window_acc=0.7281 val_trial_acc=0.8229
+[fold 4] epoch 090/120 loss=0.4702 train_acc=0.7818 val_window_acc=0.7323 val_trial_acc=0.8229
+[fold 4] epoch 100/120 loss=0.4555 train_acc=0.7857 val_window_acc=0.7323 val_trial_acc=0.8333
+[fold 4] epoch 110/120 loss=0.4522 train_acc=0.7951 val_window_acc=0.7344 val_trial_acc=0.8333
+[fold 4] epoch 120/120 loss=0.4372 train_acc=0.7987 val_window_acc=0.7292 val_trial_acc=0.8229
+================================================================================
+[fold 5] train_samples=3840 val_samples=960
+[fold 5] train_subjects=48 val_subjects=12
+[fold 5] epoch 001/120 loss=0.7482 train_acc=0.4997 val_window_acc=0.6823 val_trial_acc=0.7917
+[fold 5] epoch 010/120 loss=0.5744 train_acc=0.7052 val_window_acc=0.7281 val_trial_acc=0.7917
+[fold 5] epoch 020/120 loss=0.5298 train_acc=0.7370 val_window_acc=0.7240 val_trial_acc=0.7917
+[fold 5] epoch 030/120 loss=0.5078 train_acc=0.7581 val_window_acc=0.7042 val_trial_acc=0.8021
+[fold 5] epoch 040/120 loss=0.4833 train_acc=0.7690 val_window_acc=0.6979 val_trial_acc=0.8021
+[fold 5] epoch 050/120 loss=0.4723 train_acc=0.7766 val_window_acc=0.7000 val_trial_acc=0.7917
+[fold 5] epoch 060/120 loss=0.4566 train_acc=0.7857 val_window_acc=0.6865 val_trial_acc=0.8125
+[fold 5] epoch 070/120 loss=0.4433 train_acc=0.7966 val_window_acc=0.6979 val_trial_acc=0.8125
+[fold 5] epoch 080/120 loss=0.4330 train_acc=0.7992 val_window_acc=0.6979 val_trial_acc=0.8125
+[fold 5] epoch 090/120 loss=0.4114 train_acc=0.8148 val_window_acc=0.6958 val_trial_acc=0.8021
+[fold 5] epoch 100/120 loss=0.4148 train_acc=0.8159 val_window_acc=0.7031 val_trial_acc=0.8021
+[fold 5] epoch 110/120 loss=0.4064 train_acc=0.8187 val_window_acc=0.7000 val_trial_acc=0.8333
+[fold 5] epoch 120/120 loss=0.3958 train_acc=0.8172 val_window_acc=0.7052 val_trial_acc=0.8229
+================================================================================
+[OK] saved CV result: /home/uu202313427/EEG_SN_Competition/outputs/cv_results/cv_multitaper_5s_stratified_subject_minmax.json
+{
+  "mean_window_acc": 0.7122916666666667,
+  "std_window_acc": 0.017485112715297742,
+  "mean_trial_acc": 0.8229166666666666,
+  "std_trial_acc": 0.025515518153991456,
+  "mean_auc": 0.7728294270833334,
+  "std_auc": 0.018026055147732454,
+  "mean_neu_acc": 0.8541666666666667,
+  "std_neu_acc": 0.052704627669472995,
+  "mean_pos_acc": 0.7916666666666667,
+  "std_pos_acc": 0.034860834438919824,
+  "mean_DEP_trial_acc": 0.725,
+  "std_DEP_trial_acc": 0.06959705453537528,
+  "mean_HC_trial_acc": 0.871875,
+  "std_HC_trial_acc": 0.026882266459508208
+}
